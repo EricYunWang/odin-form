@@ -34,7 +34,7 @@ body {
     flex: 1;
     background-color: white;
     width:auto;
-    padding: 20px;
+    padding-left: 50px;
 }
 .panel3{
     flex: 1;
@@ -70,6 +70,13 @@ h1 {
 #odin {
     width: 100px;
     height: 140px;
+}
+#button_group{
+    display: flex;
+}
+form{
+    display: flex;
+    flex-direction: column;
 }
 
 .archivo-black-regular {
