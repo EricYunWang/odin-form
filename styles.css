@@ -16,7 +16,6 @@ body {
 }
 
 .panel1{
-    /* flex: 1; */
     display: flex;
     flex-direction: column;
     gap: 50px;
@@ -26,7 +25,7 @@ body {
     height: 450px;
 }
 
-#paneltext{
+.paneltext{
     font-size: 35px;
 }
 
@@ -36,9 +35,16 @@ body {
     width:auto;
     padding-top: 20px;
     padding-left: 50px;
+    box-shadow: 0 8px 6px -6px rgba(0, 0, 0, 0.4);
 }
 .panel3{
+    display: flex;
+    flex-direction: column;
     flex: 1;
+    padding-top: 20px;
+    padding-left: 50px;
+    gap: 30px;
+    font-size: 18px ;
 }
 
 h1 {
@@ -47,12 +53,12 @@ h1 {
     font-size: 130px;
 }
 
-#background{
+.background{
     display: flex;
     flex-direction: column;
 }
 
-#background span{
+.background span{
     margin-top: auto;
     margin-bottom: 10px;
     color: white;
@@ -68,11 +74,11 @@ h1 {
     height: 150px;
     background-color: rgba(0,0,0,0.5);
 }
-#odin {
+.odin {
     width: 100px;
     height: 140px;
 }
-#button_group{
+.button_group{
     display: flex;
     justify-content: flex-start;
     flex-wrap: wrap;
@@ -109,7 +115,24 @@ form{
     display: flex;
     flex-direction: column;
     padding: 30px 0px 30px 0px;
-} 
+}
+.login{
+    color: rgb(107, 23, 8);
+}
+
+button {
+  background-color: rgb(107, 23, 8);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  padding: 15px 60px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
 
 .archivo-black-regular {
   font-family: "Archivo Black", sans-serif;
