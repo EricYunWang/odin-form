@@ -16,7 +16,17 @@ body {
 }
 
 .panel1{
-    flex: 1;
+    /* flex: 1; */
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    border: 50px;
+    padding-top: 200px;
+    padding: 200px 200px 50px 50px;
+}
+
+#paneltext{
+    font-size: 30px;
 }
 
 .panel2{
